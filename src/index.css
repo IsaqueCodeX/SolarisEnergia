@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 160 100% 99%;
+    --foreground: 174 100% 6%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 174 100% 6%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 174 100% 6%;
+
+    --primary: 174 84% 32%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 38 92% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 166 76% 97%;
+    --muted-foreground: 174 30% 40%;
+
+    --accent: 166 76% 97%;
+    --accent-foreground: 174 84% 25%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 174 30% 88%;
+    --input: 174 30% 88%;
+    --ring: 174 84% 32%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 174 50% 4%;
+    --foreground: 160 20% 95%;
+    --card: 174 50% 6%;
+    --card-foreground: 160 20% 95%;
+    --popover: 174 50% 6%;
+    --popover-foreground: 160 20% 95%;
+    --primary: 174 84% 32%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 38 92% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 174 30% 12%;
+    --muted-foreground: 174 20% 60%;
+    --accent: 174 30% 12%;
+    --accent-foreground: 160 20% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 174 30% 18%;
+    --input: 174 30% 18%;
+    --ring: 174 84% 32%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+  }
+}
